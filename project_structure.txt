@@ -1,0 +1,14 @@
+
+books-api/
+├── scripts/
+│   └── scraper.py
+├── api/
+│   ├── __init__.py
+│   ├── main.py
+│   ├── models.py
+│   └── routes.py
+├── data/
+│   └── books.csv
+├── requirements.txt
+├── README.md
+└── render.yaml
